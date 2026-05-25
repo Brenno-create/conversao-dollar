@@ -1,0 +1,52 @@
+body {
+  background-color: green;text-align: center;
+}
+
+.title {
+  color: chartreuse; /* quase branco com leve verde */
+  font-size: 84px;
+  font-weight: bold;
+
+  text-shadow: 
+    0 0 5px rgba(0, 255, 150, 0.3),
+    0 0 10px rgba(0, 255, 150, 0.2);
+
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+
+
+H2 {
+  color: aliceblue;font-style: italic; font-size: 65px;
+}
+
+input, select {
+  width: 250px;
+  padding: 12px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+
+  background-color: blue;
+
+  color: white;
+
+  padding: 20px 40px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background-color: darkblue;
+
+}
